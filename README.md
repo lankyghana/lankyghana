@@ -10,6 +10,8 @@
   <a href="mailto:dktakyi001@st.ug.edu.gh"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.youtube.com/@lankyghana"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white" alt="YouTube"/></a>
   <a href="https://www.tiktok.com/@lankyitech"><img src="https://img.shields.io/badge/TikTok-000000?style=flat&logo=tiktok&logoColor=white" alt="TikTok"/></a>
+  <br/>
+  <a href="https://user-badge.committers.top/ghana/lankyghana"><img src="https://user-badge.committers.top/ghana/lankyghana.svg" alt="committers.top badge"/></a>
 </p>
 
 ---
