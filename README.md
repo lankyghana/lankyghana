@@ -116,16 +116,6 @@ A teaching tool that runs real operating systems algorithms, shows each step as 
 
 `TypeScript` `Next.js 15` `NestJS 10` `Prisma` `PostgreSQL 16` `Playwright`
 
-### Radio Univers Staff Management System *(private repository)*
-
-An internal, login-only platform for coordinating newsroom work at Radio Univers: stories, producer assignments, the Head of Production duty roster, and editorial review by the HOP and Editor-in-Chief.
-
-- Authentication with server-side sessions, password reset and staff administration
-- Story workflow covering drafting, two-stage review, rejection and reassignment
-- Decisions recorded as ADRs; status reported openly (in active development, not yet production-ready)
-
-`Next.js` `NestJS` `Prisma` `PostgreSQL` `shadcn/ui` `pnpm monorepo` `Vitest` `Playwright`
-
 ### SkillTech Cohort LMS *(private repository)*
 
 A platform for running cohort-based online courses, with separate roles for students, instructors and administrators.
@@ -146,15 +136,6 @@ A free event management and registration platform. Organisers publish events and
 
 `Next.js` `NestJS` `Prisma` `pnpm monorepo` `Docker`
 
-### [Odenehouk Booking Platform](https://github.com/lankyghana/odenehouk-booking-platform)
-
-A booking platform with a public booking calendar and an admin dashboard for managing offers, bookings, payments and customers.
-
-- Stripe payments, drag-and-drop rescheduling, role-based access control
-- CSRF protection, rate limiting and email verification
-
-`Laravel 12` `Tailwind CSS 4` `Alpine.js` `Vite` `MySQL` `Stripe`
-
 <details>
 <summary><b>More projects</b></summary>
 <br/>
@@ -169,12 +150,6 @@ A booking platform with a public booking calendar and an admin dashboard for man
 | [commit-by-file](https://github.com/lankyghana/git-auto-commit-by-file) | Interactive CLI for writing one Conventional Commit per file | Python |
 
 </details>
-
-### Team and organisation work
-
-- **GeoJoy Company Ltd, client project** (University of Ghana DCIT 208, private team repository): engineering contributor on a PHP team project for a real client.
-- **IID Solutions** (private organisation repositories): contributor to internal products including **ProjectJen**.
-- **ECG Fault Dispatch and Repair Optimizer** ([exornamb/ecg-fault-and-repair-optimizer](https://github.com/exornamb/ecg-fault-and-repair-optimizer)): contributor to a Java group project (DCIT 204/308).
 
 ---
 
