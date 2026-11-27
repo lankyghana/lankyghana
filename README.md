@@ -155,23 +155,6 @@ A free event management and registration platform. Organisers publish events and
 
 ---
 
-## GitHub activity
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lankyghana&theme=github_dark" alt="Contribution activity for lankyghana" width="100%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lankyghana&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true" alt="GitHub stats for lankyghana" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lankyghana&layout=compact&langs_count=8&theme=github_dark&hide_border=true" alt="Most used languages" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=lankyghana&theme=github-dark-blue&hide_border=true" alt="Contribution streak for lankyghana"/>
-</p>
-
----
-
 ## Currently exploring
 
 - **Monorepo architecture.** Next.js and NestJS apps that share typed packages through pnpm workspaces.
